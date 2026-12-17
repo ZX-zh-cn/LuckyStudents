@@ -19,6 +19,7 @@ A simple GUI lottery program built with Python + Tkinter, designed for classroom
 Requires Python 3 with built-in Tkinter
 ```bash
 python LuckyStudents.py
+```
 
 ### 方式二：下载可执行文件 / Download exe
 在Release中下载**LuckyStudents.exe**，由pyinstaller打包，可直接运行
