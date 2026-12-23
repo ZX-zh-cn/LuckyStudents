@@ -45,8 +45,8 @@ def ChouDaJiang():
         listStu.insert(0,choudaoderen)
         
     if Useds:
-        if len(used) >= 45:
-            tk.messagebox.showinfo("提示","全部45人都抽过了！")
+        if len(used) >= 45-sum(Tem):
+            tk.messagebox.showinfo("提示","全部人都抽过了！")
             return
         while True:
             choudaoderen = random.randint(1,45)
