@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PyInstaller
+luckyStudents.dist/
+luckyStudents.build/
+dist/
+build/
+nuitka-crash-report.xml
+LuckyStudents.spec
+*.spec
+__pycache__/
+
