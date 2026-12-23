@@ -229,6 +229,7 @@ dist/
 build/
 nuitka-crash-report.xml
 LuckyStudents.spec
+LuckyStudents.exe
 *.spec
 __pycache__/
 
